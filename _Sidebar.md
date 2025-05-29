@@ -1,4 +1,6 @@
 ## [[Home | Home]]
 
-[[devnet-1/connections|devnet-1/connections]]
-[[devnet-1/pre funded accounts|devnet-1/pre funded accounts]]
+### **Devnet 1**
+
+[[Connections|Connections]]
+[[Pre Funded Accounts|Pre Funded Accounts]]
