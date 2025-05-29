@@ -1,4 +1,4 @@
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
 Name | Protocol | Use | IP Address
 -- | -- | -- | --
 cl-1-lighthouse-geth | tcp | api | http://34.10.136.98:4000/
