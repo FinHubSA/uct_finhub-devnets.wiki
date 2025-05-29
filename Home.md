@@ -14,4 +14,6 @@ If you have any issues, or run into any problems, please contact Takunda Chirema
 
 [[Pre Funded Accounts|Pre Funded Accounts]]
 
+[[DApps|DApps]]
+
 </div>
