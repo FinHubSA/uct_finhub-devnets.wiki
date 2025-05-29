@@ -8,6 +8,10 @@ If you have any issues, or run into any problems, please contact Takunda Chirema
 
 ## Table of Content
 
-[[devnet-1|devnet-1]]
+### **Devnet 1**
+
+[[Connections|Connections]]
+
+[[Pre Funded Accounts|Pre Funded Accounts]]
 
 </div>
