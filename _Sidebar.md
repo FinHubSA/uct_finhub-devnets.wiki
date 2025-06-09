@@ -2,7 +2,7 @@
 
 ### **Devnet 1**
 
-[[Connections|Connections]]
+[[Devnet1/Connections|Devnet1/Connections]]
 
 [[Pre Funded Accounts|Pre Funded Accounts]]
 
