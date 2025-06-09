@@ -16,4 +16,12 @@ If you have any issues, or run into any problems, please contact Takunda Chirema
 
 [[Devnet1/DApps|Devnet1/DApps]]
 
+### **Devnet 2**
+
+[[Devnet2/Connections|Devnet2/Connections]]
+
+[[Devnet2/Pre Funded Accounts|Devnet2/Pre Funded Accounts]]
+
+[[Devnet2/DApps|Devnet2/DApps]]
+
 </div>
