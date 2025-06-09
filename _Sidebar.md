@@ -4,6 +4,6 @@
 
 [[Devnet1/Connections|Devnet1/Connections]]
 
-[[Pre Funded Accounts|Pre Funded Accounts]]
+[[Devnet1/Pre Funded Accounts|Devnet1/Pre Funded Accounts]]
 
 [[DApps|DApps]]
