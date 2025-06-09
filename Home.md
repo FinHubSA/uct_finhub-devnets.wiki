@@ -10,10 +10,10 @@ If you have any issues, or run into any problems, please contact Takunda Chirema
 
 ### **Devnet 1**
 
-[[Connections|Connections]]
+[[Devnet1/Connections|Devnet1/Connections]]
 
-[[Pre Funded Accounts|Pre Funded Accounts]]
+[[Devnet1/Pre Funded Accounts|Devnet1/Pre Funded Accounts]]
 
-[[DApps|DApps]]
+[[Devnet1/DApps|Devnet1/DApps]]
 
 </div>
