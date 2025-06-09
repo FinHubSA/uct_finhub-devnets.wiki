@@ -6,4 +6,4 @@
 
 [[Devnet1/Pre Funded Accounts|Devnet1/Pre Funded Accounts]]
 
-[[DApps|DApps]]
+[[Devnet1/DApps|Devnet1/DApps]]
