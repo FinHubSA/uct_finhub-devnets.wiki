@@ -18,6 +18,8 @@ If you have any issues, or run into any problems, please contact Takunda Chirema
 
 ### **Devnet 2**
 
+This is the devnet of UZH and these is UCTs node details.
+
 [[Devnet2/Connections|Devnet2/Connections]]
 
 [[Devnet2/Pre Funded Accounts|Devnet2/Pre Funded Accounts]]
