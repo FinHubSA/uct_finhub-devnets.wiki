@@ -11,6 +11,7 @@ el-1-geth-lighthouse | tcp | engine-rpc | http://34.35.4.203:8551/
   | tpc | rpc | http://34.35.4.203:8545/
   | tcp | tcp-discovery | http://34.35.4.203:30303/
   | udp | udp-discovery | http://34.35.4.203:30303/
+dora-explorer | tcp | block explorer | http://34.35.4.203:8080/
 
 </center>
 
